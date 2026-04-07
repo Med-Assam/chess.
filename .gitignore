@@ -1,0 +1,12 @@
+# Build artefacts
+chess.exe
+*.o
+*.d
+
+# macOS
+.DS_Store
+
+# Editor artefacts
+*.swp
+*.swo
+*~
